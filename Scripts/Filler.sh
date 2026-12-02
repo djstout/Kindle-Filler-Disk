@@ -138,7 +138,7 @@ fs_pick_storage() {
 # archive of zero-filled files (bundled in the repo's Zips/ folder) and copy its
 # contents onto the device. The archives hold ~8/16/32/64 GB of data but are
 # only a few MB to download (zeros compress ~1000:1).
-ZIP_BASE_URL="https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Zips"
+ZIP_BASE_URL="https://github.com/djstout/Kindle-Filler-Disk/raw/main/Zips"
 
 choose_zip_bucket() {
     # Pick the largest bucket (GB) that fits in the given free MB.
@@ -548,7 +548,7 @@ ask_min_free() {
 # libmtp program (kindle_mtp_fill.c) and let it do the work. See the comments
 # in that file for the libmtp quirks it works around (e.g. the USB reset on
 # close that knocks Kindle Scribe / Colorsoft off the bus until replugged).
-MTP_HELPER_URL="https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/kindle_mtp_fill.c"
+MTP_HELPER_URL="https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/kindle_mtp_fill.c"
 
 macos_mtp_flow() {
     echo "[*] No Kindle volume in /Volumes. Newer Kindles use MTP, which macOS"

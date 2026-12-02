@@ -263,7 +263,7 @@ function Get-MtpNextIndex($folder) {
 # When the per-file fill method fails entirely, download a pre-built archive of
 # zero-filled files and copy its contents onto the device. Archives hold
 # ~8/16/32/64 GB but are only a few MB to download (zeros compress ~1000:1).
-$script:ZipBaseUrl = "https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Zips"
+$script:ZipBaseUrl = "https://github.com/djstout/Kindle-Filler-Disk/raw/main/Zips"
 
 function Get-ZipBucket($freeBytes) {
     $gb = $freeBytes / 1GB

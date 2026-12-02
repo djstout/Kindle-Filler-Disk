@@ -8,10 +8,10 @@ Kindle Disk Filler Utility: creates large dummy files to fill Kindle storage and
 
 ```bash
 # Linux/macOS
-curl -fsSL https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/Filler.sh | bash
+curl -fsSL https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/Filler.sh | bash
 
 # Windows (PowerShell)
-irm https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex
+irm https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex
 ```
 
 ## Scripts

@@ -28,17 +28,17 @@ Connect the Kindle by USB and unlock it, then run the command for your system.
 
 **Windows (PowerShell)**
 ```powershell
-irm https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex
+irm https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex
 ```
 
 **Windows (Command Prompt)**
 ```cmd
-powershell -Command "irm https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex"
+powershell -Command "irm https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/Filler.ps1 | iex"
 ```
 
 **Linux / macOS**
 ```bash
-curl -fsSL https://github.com/iiroak/Kindle-Filler-Disk/raw/main/Scripts/Filler.sh | bash
+curl -fsSL https://github.com/djstout/Kindle-Filler-Disk/raw/main/Scripts/Filler.sh | bash
 ```
 
 Newer Kindles use MTP and need one extra package:
@@ -208,7 +208,7 @@ cc -O2 -o kindle_mtp_fill Scripts/kindle_mtp_fill.c \
 If the normal fill writes nothing (for example, an MTP device that refuses
 scripted writes), the scripts offer a last-resort fallback. They download a
 pre-built archive of zero-filled files from this repo's
-[`Zips/`](https://github.com/iiroak/Kindle-Filler-Disk/tree/main/Zips) folder and
+[`Zips/`](https://github.com/djstout/Kindle-Filler-Disk/tree/main/Zips) folder and
 copy its contents into `fill_disk/`.
 
 - Archives are small to download (about 8–66 MB) but expand to about
